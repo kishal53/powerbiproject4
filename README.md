@@ -244,15 +244,30 @@ Access the project explanation video:
 
 📸 Screenshots
 
-Screenshot 1 — Workforce Overview ![Workforce Overview](screenshots/pr4_page1.png)
+Screenshot 1 — Workforce Overview !
 
-Screenshot 2 — Attrition & Retention ![Attrition](screenshots/pr4_page2.png)
+<img width="1051" height="660" alt="page 1" src="https://github.com/user-attachments/assets/ef3a12cb-dbf8-4bf0-889d-7442bcea425f" />
 
-Screenshot 3 — Compensation Analytics ![Compensation](screenshots/pr4_page3.png)
 
-Screenshot 4 — Performance & Promotion ![Performance](screenshots/pr4_page4.png)
+Screenshot 2 — Attrition & Retention !
 
-Screenshot 5 — Executive Summary ![Executive Summary](screenshots/pr4_page5.png)
+<img width="1033" height="715" alt="page 2" src="https://github.com/user-attachments/assets/b5135d4f-00ba-4230-b162-430bd3bad33f" />
+
+
+Screenshot 3 — Compensation Analytics !
+
+<img width="1027" height="687" alt="page 3" src="https://github.com/user-attachments/assets/49cef43e-974d-4137-86a7-9758cc4bc006" />
+
+
+Screenshot 4 — Performance & Promotion !
+
+<img width="1057" height="715" alt="page 4" src="https://github.com/user-attachments/assets/7b03da02-aeaa-43b1-973a-cfc977d72d48" />
+
+
+Screenshot 5 — Executive Summary !
+
+<img width="1047" height="681" alt="page 5" src="https://github.com/user-attachments/assets/186fc534-a961-4bac-8334-dc17d9e836ab" />
+
 
 Made with ❤️ and ☕
 
