@@ -240,7 +240,7 @@ Tool: Microsoft Power BI Desktop.
 
 Access the project explanation video:
 
-📂 Open Accenture HR Project Explanation on Google Drive ← replace with your link
+📂 https://drive.google.com/file/d/1AiDNVdDoaSollOfjo_hNwUQyEXElz35Q/view?usp=sharing
 
 📸 Screenshots
 
